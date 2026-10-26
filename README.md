@@ -11,7 +11,7 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=FFFFFF&size=35&center=true&vCenter=true&width=1000&lines=Hello,+My+name+is+Simone+Penido;I'm+from+Brazil;I'm+IT+Student;Heavy+Metal+Fan;Be+Welcome!+:%29)](https://git.io/typing-svg)
 
-[![Simone Penido's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=SimonePenido&bg_color=0d1117&color=950101&line=950101&point=950101&area=true&border_color=950101)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Simone's GitHub Activity](https://github-readme-stats.vercel.app/api?username=SimonePenido&show_icons=true&theme=dark&title_color=950101&text_color=ffffff&bg_color=0d1117)](https://github.com/anuraghazra/github-readme-stats)
 
 
 <br>
